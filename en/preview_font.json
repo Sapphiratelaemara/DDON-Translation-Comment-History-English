@@ -130,16 +130,16 @@
     "fg": "#ffffff"
   },
   "chat": {
-    "font_sz": 18,
+    "font_sz": 13,
     "line_spacing": 1,
     "crop": [
-      71,
-      18,
-      381,
-      124
+      16,
+      0,
+      317,
+      120
     ],
-    "text_x": 7,
-    "text_y": 6,
+    "text_x": 24,
+    "text_y": 3,
     "fg": "#ffffff"
   },
   "choice": {
