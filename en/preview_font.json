@@ -130,7 +130,7 @@
     "fg": "#ffffff"
   },
   "chat": {
-    "font_sz": 13,
+    "font_sz": 14,
     "line_spacing": 1,
     "crop": [
       16,
