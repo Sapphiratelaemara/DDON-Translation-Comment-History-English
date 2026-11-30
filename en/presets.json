@@ -5,9 +5,15 @@
     "Quest Info": 40,
     "Substory": 31,
     "Tutorials": 48,
-    "Chatbox": 36,
+    "Chatbox": 44,
+    "Chatbox (Pawn)": 44,
+    "Chatbox (NPC)": 44,
     "Pop-up/examines": 45,
     "Unlimited": 999
+  },
+  "first_line_presets": {
+    "Chatbox": 35,
+    "Chatbox (Pawn)": 20
   },
   "wall_presets": {
     "Dialogue Box": 6,
